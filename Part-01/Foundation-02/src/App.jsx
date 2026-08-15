@@ -39,7 +39,7 @@ function App() {
 
   return (
     <>
-      <div className='.body'> 
+      <div className='body'> 
         <h1> Hello {name} from chaiCode! </h1>
         {/* Can't return 2 html tags, hence bind it in a single html tag */}
         <h2> These are the shows of the Day </h2>
@@ -57,4 +57,4 @@ function App() {
   );
 }
 
-export default App
+export default App;
