@@ -1,4 +1,4 @@
-.body {
+body {
   background: black;
   color: aliceblue;
 }
@@ -8,12 +8,13 @@
   grid-template-columns: repeat(4, 1fr);
   border: 1px solid white;
   border-radius: 5px;
-  justify-content: space-around;
   padding: 10px;
   margin: 5px;
 }
 
 .gridChild {
+  align-items: center;
+  justify-content: space-around;
   margin: 5px;
   padding: 6px 2px;
   border: 0.5px solid rgb(62, 62, 62);
