@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>React App</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+    <!-- load babel -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </head>
+
+  <body>
+    <h1>Learn React</h1>
+    <div id="root">This is classic root space</div>
+    
+    <script type="text/babel">
+        const Chai = () => {
+            return <h2> Chai is good! </h2>
+        }
+
+        const App = () => {
+            return (
+                <div>
+                    <h1> Welcome to React, with JSX syntax </h1>
+                    <Chai />
+                </div>
+            )
+        }
+
+        const root = ReactDOM.createRoot(document.getElementById("root"));
+        root.render(<App />);
+        
+    </script>
+
+  </body>
+</html>
